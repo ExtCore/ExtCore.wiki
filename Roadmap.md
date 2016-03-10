@@ -1,4 +1,5 @@
 ## Alpha 6
 
 1. ~~Check extensions directory existence (now it throws IO exception instead)~~.
-2. Split ExtensionManager into two classes: AssemblyContainer and ExtensionManager (names should be reviewed). AssemblyContainer will only be used to store all available assemblies, returned by AssemblyManager.GetAssemblies(), for global access. ExtensionManager will be used to get one/many implementation/instance of the given type. It is common use case so it will reduce code duplication (especially inside ExtCore.Data extension).
+2. Option to specify path of the extensions directory in the configuration (now it is hardcoded).
+3. Split ExtensionManager into two classes: AssemblyContainer and ExtensionManager (names should be reviewed). AssemblyContainer will only be used to store all available assemblies, returned by AssemblyManager.GetAssemblies(), for global access. ExtensionManager will be used to get one/many implementation/instance of the given type. It is common use case so it will reduce code duplication (especially inside ExtCore.Data extension).
