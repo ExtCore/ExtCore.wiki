@@ -1,6 +1,6 @@
 ## Alpha 7
 
-
+1. Fix application web root (not it is set to / instead of /wwwroot).
 
 ## Alpha 6 (fixed)
 
