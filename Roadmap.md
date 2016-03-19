@@ -1,6 +1,6 @@
 ## Alpha 8
 
-## Alpha 7
+## Alpha 7 (fixed)
 
 1. ~~Fix application web root (not it is set to / instead of /wwwroot).~~
 
