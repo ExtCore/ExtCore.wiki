@@ -3,6 +3,7 @@
 ## Alpha 7 (fixed)
 
 1. ~~Fix application web root (not it is set to / instead of /wwwroot).~~
+2. Add possibility to register routes without extensions.
 
 ## Alpha 6 (fixed)
 
