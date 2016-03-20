@@ -3,7 +3,7 @@
 ## Alpha 7 (fixed)
 
 1. ~~Fix application web root (not it is set to / instead of /wwwroot).~~
-2. Add possibility to register routes without extensions.
+2. Improve routes registering process to be able to change the order of the routes and to add routes from the main web application (not it is possible using extensions only).
 
 ## Alpha 6 (fixed)
 
